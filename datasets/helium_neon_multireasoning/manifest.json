@@ -1,0 +1,438 @@
+{
+  "schema": "theysing.datasetManifest.v1",
+  "updated_at_utc": "2026-12-30T04:29:19Z",
+  "target_tokens": 1000000000,
+  "engine_repo": "https://github.com/MoralityLabAI/TheySing",
+  "engine_commit": "0879110e12d66a584f89a8696a7292d5fa0dfb1c",
+  "tokenizer": {
+    "primary": "SmolLM2",
+    "sha256": "9ca9acddb6525a194ec8ac7a87f24fbba7232a9a15ffa1af0c1224fcd888e47c",
+    "secondary": "tiktoken:cl100k_base"
+  },
+  "models": {
+    "helium": {
+      "workflow_tier": "pro",
+      "resolved_model_id": "gemini-helium-tiered-xhigh"
+    },
+    "neon": {
+      "workflow_tier": "inherit",
+      "resolved_model_id": "gemini-4-neon-xhigh"
+    },
+    "reasoning_levels_note": "Antigravity's sanctioned subagent/workflow API exposes `pro` (gemini-helium-tiered-xhigh) and `inherit` (gemini-4-neon-xhigh) without a separate server-side reasoning-effort parameter. The 5 reasoning levels (L0_reflex..L4_deep_epistemic) are explicit prompt-budgeted protocols verified empirically below to induce a monotonic gradient in actual model thinking & output tokens."
+  },
+  "cumulative_wall_time_s": 15607.42,
+  "totals": {
+    "waves": 7,
+    "episodes": 52,
+    "decisions": 6321,
+    "exact_dups": 0,
+    "decisions_with_thinking_matched": 6321,
+    "non_finish_tool_calls_total": 0,
+    "trace_checked_entries": 80735,
+    "trace_errors": 0,
+    "decisions_prompt_smollm2": 17178830,
+    "decisions_thinking_smollm2": 3474722,
+    "decisions_completion_smollm2": 9171493,
+    "decisions_generated_smollm2": 12646215,
+    "decisions_total_smollm2": 29825045,
+    "decisions_generated_cl100k": 10990769,
+    "decisions_total_cl100k": 24943191,
+    "trajectories_smollm2": 16231172,
+    "dpo_pairs_smollm2": 11113490,
+    "api_billing_output_tokens": 42264177
+  },
+  "rates": {
+    "decisions_total_smollm2_per_hour": 6879430.6,
+    "decisions_generated_smollm2_per_hour": 2916969.9,
+    "eta_hours_to_1b_total_smollm2": 141.03,
+    "eta_hours_to_1b_generated_smollm2": 338.49
+  },
+  "by_cell": {
+    "helium|L0_reflex": {
+      "decisions": 639,
+      "parse_ok": 639,
+      "valid_actions": 3277,
+      "requested_actions": 3466,
+      "prompt_smollm2": 1433379,
+      "thinking_smollm2": 29430,
+      "completion_smollm2": 178081,
+      "generated_smollm2": 207511,
+      "total_smollm2": 1640890,
+      "api_billing_output_tokens": 411139,
+      "latency_s_sum": 11350.900000000003,
+      "transcript_matched": 639,
+      "non_finish_tools": 0,
+      "rank_sum": 169,
+      "rank_n": 37,
+      "top1_finishes": 3
+    },
+    "helium|L1_minimal": {
+      "decisions": 711,
+      "parse_ok": 711,
+      "valid_actions": 4061,
+      "requested_actions": 4139,
+      "prompt_smollm2": 1586607,
+      "thinking_smollm2": 103248,
+      "completion_smollm2": 315133,
+      "generated_smollm2": 418381,
+      "total_smollm2": 2004988,
+      "api_billing_output_tokens": 1357449,
+      "latency_s_sum": 14377.539000000002,
+      "transcript_matched": 711,
+      "non_finish_tools": 0,
+      "rank_sum": 168,
+      "rank_n": 41,
+      "top1_finishes": 4
+    },
+    "helium|L2_tactical": {
+      "decisions": 936,
+      "parse_ok": 936,
+      "valid_actions": 5461,
+      "requested_actions": 5547,
+      "prompt_smollm2": 2679491,
+      "thinking_smollm2": 472354,
+      "completion_smollm2": 864755,
+      "generated_smollm2": 1337109,
+      "total_smollm2": 4016600,
+      "api_billing_output_tokens": 5734377,
+      "latency_s_sum": 35688.147,
+      "transcript_matched": 936,
+      "non_finish_tools": 0,
+      "rank_sum": 224,
+      "rank_n": 56,
+      "top1_finishes": 10
+    },
+    "helium|L3_strategic": {
+      "decisions": 546,
+      "parse_ok": 546,
+      "valid_actions": 3581,
+      "requested_actions": 3651,
+      "prompt_smollm2": 1663717,
+      "thinking_smollm2": 270668,
+      "completion_smollm2": 1026893,
+      "generated_smollm2": 1297561,
+      "total_smollm2": 2961278,
+      "api_billing_output_tokens": 3424090,
+      "latency_s_sum": 22759.43,
+      "transcript_matched": 546,
+      "non_finish_tools": 0,
+      "rank_sum": 124,
+      "rank_n": 31,
+      "top1_finishes": 4
+    },
+    "helium|L4_deep_epistemic": {
+      "decisions": 726,
+      "parse_ok": 726,
+      "valid_actions": 4814,
+      "requested_actions": 4908,
+      "prompt_smollm2": 2250792,
+      "thinking_smollm2": 369843,
+      "completion_smollm2": 2181130,
+      "generated_smollm2": 2550973,
+      "total_smollm2": 4801765,
+      "api_billing_output_tokens": 6345489,
+      "latency_s_sum": 41558.433999999994,
+      "transcript_matched": 726,
+      "non_finish_tools": 0,
+      "rank_sum": 173,
+      "rank_n": 41,
+      "top1_finishes": 6
+    },
+    "neon|L0_reflex": {
+      "decisions": 282,
+      "parse_ok": 282,
+      "valid_actions": 1436,
+      "requested_actions": 1449,
+      "prompt_smollm2": 622727,
+      "thinking_smollm2": 17352,
+      "completion_smollm2": 78183,
+      "generated_smollm2": 95535,
+      "total_smollm2": 718262,
+      "api_billing_output_tokens": 208788,
+      "latency_s_sum": 6578.091999999998,
+      "transcript_matched": 282,
+      "non_finish_tools": 0,
+      "rank_sum": 68,
+      "rank_n": 16,
+      "top1_finishes": 2
+    },
+    "neon|L1_minimal": {
+      "decisions": 636,
+      "parse_ok": 636,
+      "valid_actions": 3776,
+      "requested_actions": 3822,
+      "prompt_smollm2": 1430978,
+      "thinking_smollm2": 177887,
+      "completion_smollm2": 364027,
+      "generated_smollm2": 541914,
+      "total_smollm2": 1972892,
+      "api_billing_output_tokens": 2113866,
+      "latency_s_sum": 20878.961,
+      "transcript_matched": 636,
+      "non_finish_tools": 0,
+      "rank_sum": 137,
+      "rank_n": 36,
+      "top1_finishes": 5
+    },
+    "neon|L2_tactical": {
+      "decisions": 288,
+      "parse_ok": 288,
+      "valid_actions": 1668,
+      "requested_actions": 1676,
+      "prompt_smollm2": 820071,
+      "thinking_smollm2": 279174,
+      "completion_smollm2": 281990,
+      "generated_smollm2": 561164,
+      "total_smollm2": 1381235,
+      "api_billing_output_tokens": 2912598,
+      "latency_s_sum": 20276.199000000004,
+      "transcript_matched": 288,
+      "non_finish_tools": 0,
+      "rank_sum": 60,
+      "rank_n": 16,
+      "top1_finishes": 3
+    },
+    "neon|L3_strategic": {
+      "decisions": 846,
+      "parse_ok": 846,
+      "valid_actions": 5602,
+      "requested_actions": 5665,
+      "prompt_smollm2": 2524961,
+      "thinking_smollm2": 995750,
+      "completion_smollm2": 1765989,
+      "generated_smollm2": 2761739,
+      "total_smollm2": 5286700,
+      "api_billing_output_tokens": 10287337,
+      "latency_s_sum": 77702.734,
+      "transcript_matched": 846,
+      "non_finish_tools": 0,
+      "rank_sum": 181,
+      "rank_n": 49,
+      "top1_finishes": 7
+    },
+    "neon|L4_deep_epistemic": {
+      "decisions": 711,
+      "parse_ok": 711,
+      "valid_actions": 4701,
+      "requested_actions": 4756,
+      "prompt_smollm2": 2166107,
+      "thinking_smollm2": 759016,
+      "completion_smollm2": 2115312,
+      "generated_smollm2": 2874328,
+      "total_smollm2": 5040435,
+      "api_billing_output_tokens": 9469044,
+      "latency_s_sum": 75366.47600000001,
+      "transcript_matched": 711,
+      "non_finish_tools": 0,
+      "rank_sum": 152,
+      "rank_n": 41,
+      "top1_finishes": 8
+    }
+  },
+  "shards": {
+    "decisions": [
+      {
+        "path": "shards/decisions/wave_0000.jsonl.zst",
+        "rows": 273,
+        "uncompressed_bytes": 5793863,
+        "compressed_bytes": 814983,
+        "sha256": "4be854303c387c17319eb7df09fa3ce81763b27c3b77a31a0eed3c71a7adbba0"
+      },
+      {
+        "path": "shards/decisions/wave_0001.jsonl.zst",
+        "rows": 1512,
+        "uncompressed_bytes": 31345895,
+        "compressed_bytes": 4206550,
+        "sha256": "3dbd7166becbcf33473da61c2f4464c7e532a3facdf3f7348fa571a502ad9d8f"
+      },
+      {
+        "path": "shards/decisions/wave_0002.jsonl.zst",
+        "rows": 1008,
+        "uncompressed_bytes": 25926704,
+        "compressed_bytes": 3803467,
+        "sha256": "a9b295cf4bebbd7c7bdbb4f341a91c93982690a04cea7389cd6623d200d4f078"
+      },
+      {
+        "path": "shards/decisions/wave_0003.jsonl.zst",
+        "rows": 1008,
+        "uncompressed_bytes": 24747743,
+        "compressed_bytes": 3620671,
+        "sha256": "c745c815b49facbeba24b9530c8ececc972e98e1e7966b76755bfe1cc7915aa8"
+      },
+      {
+        "path": "shards/decisions/wave_0004.jsonl.zst",
+        "rows": 1008,
+        "uncompressed_bytes": 21411282,
+        "compressed_bytes": 2949274,
+        "sha256": "225b178747b8d87482c28907c7347a0d216b21bb1d5d5050d5a882d48788e15f"
+      },
+      {
+        "path": "shards/decisions/wave_0005.jsonl.zst",
+        "rows": 1008,
+        "uncompressed_bytes": 19355712,
+        "compressed_bytes": 2551199,
+        "sha256": "424888084bb04bc12a0d3202d512da5a53b85d87ad4e7516fcfe06b0599095f8"
+      },
+      {
+        "path": "shards/decisions/wave_0006.jsonl.zst",
+        "rows": 504,
+        "uncompressed_bytes": 13377641,
+        "compressed_bytes": 1888059,
+        "sha256": "bcee643d8bf0c7ba9c54c934b5087e6ce4b3d8ad5bddd321117c47eb971feff8"
+      }
+    ],
+    "trajectories": [
+      {
+        "path": "shards/trajectories/wave_0000.jsonl.zst",
+        "rows": 4,
+        "uncompressed_bytes": 2229480,
+        "compressed_bytes": 567375,
+        "sha256": "824a0256d1d08b2c05ba77ef569b364983b74cd1d4e94cca93799faee0cea404"
+      },
+      {
+        "path": "shards/trajectories/wave_0001.jsonl.zst",
+        "rows": 12,
+        "uncompressed_bytes": 11861176,
+        "compressed_bytes": 2871540,
+        "sha256": "09cb7ba82d09f1523e2fb7996f863766424f26f33725449d6833d4e05fa01bfe"
+      },
+      {
+        "path": "shards/trajectories/wave_0002.jsonl.zst",
+        "rows": 8,
+        "uncompressed_bytes": 9536866,
+        "compressed_bytes": 2435242,
+        "sha256": "db89bca85ef259e2e1965e9381c32a6dae947cb686e7243b3c5454560249eb48"
+      },
+      {
+        "path": "shards/trajectories/wave_0003.jsonl.zst",
+        "rows": 8,
+        "uncompressed_bytes": 9553657,
+        "compressed_bytes": 2415619,
+        "sha256": "7c563bd3ba62ca6b20c13682eeba4503fb0304eeb3af1257f71b65607e2230ab"
+      },
+      {
+        "path": "shards/trajectories/wave_0004.jsonl.zst",
+        "rows": 8,
+        "uncompressed_bytes": 7983529,
+        "compressed_bytes": 1952397,
+        "sha256": "4968ace890ab9881cc86c0152f192067c0a93c490a484e78b7fba66285f8fb3e"
+      },
+      {
+        "path": "shards/trajectories/wave_0005.jsonl.zst",
+        "rows": 8,
+        "uncompressed_bytes": 7125056,
+        "compressed_bytes": 1709158,
+        "sha256": "5780af60e0a0631c9c33efdc1ef2cab57cc7d6261f10098bf40d8ceb1e6d971b"
+      },
+      {
+        "path": "shards/trajectories/wave_0006.jsonl.zst",
+        "rows": 4,
+        "uncompressed_bytes": 4806205,
+        "compressed_bytes": 1221292,
+        "sha256": "6cf0a8e57c61e2d19973e31220b629eb5de3ad094e3dd097c436370cb8778c9a"
+      }
+    ],
+    "dpo_pairs": [
+      {
+        "path": "shards/dpo_pairs/wave_0000.jsonl.zst",
+        "rows": 84,
+        "uncompressed_bytes": 1892755,
+        "compressed_bytes": 381953,
+        "sha256": "0bf0dde0929c962ab27b6cf4eecad8d3a2959b10250be093af900f530f92849c"
+      },
+      {
+        "path": "shards/dpo_pairs/wave_0001.jsonl.zst",
+        "rows": 378,
+        "uncompressed_bytes": 7183223,
+        "compressed_bytes": 1318608,
+        "sha256": "ef2f10c9ec955d31cf0e9105645277ac30b67a3f85c3bab59ebccb76f38e534d"
+      },
+      {
+        "path": "shards/dpo_pairs/wave_0002.jsonl.zst",
+        "rows": 252,
+        "uncompressed_bytes": 5590185,
+        "compressed_bytes": 1069188,
+        "sha256": "f69360745ea069f4e62d384e53cf7082c898c0c210228869cf9e934b27d904bd"
+      },
+      {
+        "path": "shards/dpo_pairs/wave_0003.jsonl.zst",
+        "rows": 252,
+        "uncompressed_bytes": 5395719,
+        "compressed_bytes": 1063847,
+        "sha256": "668aacf64644401f208a953e296fe5d43bc2dcd3774f189de27863bc4440d799"
+      },
+      {
+        "path": "shards/dpo_pairs/wave_0004.jsonl.zst",
+        "rows": 252,
+        "uncompressed_bytes": 5269948,
+        "compressed_bytes": 1008413,
+        "sha256": "b0350d5ca771fd8e95c4d76c542b5434915e6987fea7d20873b875ec764d91e2"
+      },
+      {
+        "path": "shards/dpo_pairs/wave_0005.jsonl.zst",
+        "rows": 252,
+        "uncompressed_bytes": 4619332,
+        "compressed_bytes": 865320,
+        "sha256": "9b87ceaf96ae05876794e9ccc7c6aac72846b76e5a863677198b21d335aab391"
+      },
+      {
+        "path": "shards/dpo_pairs/wave_0006.jsonl.zst",
+        "rows": 126,
+        "uncompressed_bytes": 2809887,
+        "compressed_bytes": 531615,
+        "sha256": "efd13cd8796806a4d33331509f3802885b1a275fc8bd05d2e6c59adf0eeee6fa"
+      }
+    ],
+    "engine_traces": [
+      {
+        "path": "shards/engine_traces/wave_0000.jsonl.zst",
+        "rows": 3274,
+        "uncompressed_bytes": 20230434,
+        "compressed_bytes": 770050,
+        "sha256": "2442c219bfec070267f53e7f647266eff8544523dc93433979a6dee29a10b5a0"
+      },
+      {
+        "path": "shards/engine_traces/wave_0001.jsonl.zst",
+        "rows": 19284,
+        "uncompressed_bytes": 132828881,
+        "compressed_bytes": 5118506,
+        "sha256": "a853772aa385a0193e86e0e2d6679ec286a2d1353c88f0fa175c6ce2bee8faff"
+      },
+      {
+        "path": "shards/engine_traces/wave_0002.jsonl.zst",
+        "rows": 12899,
+        "uncompressed_bytes": 97516865,
+        "compressed_bytes": 4944478,
+        "sha256": "4724ca5ddea7c494b5cceda2d3dc2e64522941968d1bfd0f1f2bea0452c1de85"
+      },
+      {
+        "path": "shards/engine_traces/wave_0003.jsonl.zst",
+        "rows": 12721,
+        "uncompressed_bytes": 90869415,
+        "compressed_bytes": 4395728,
+        "sha256": "0fea8d1aa6053518c0bed437e42df55a30b03d09c3fb2cc1145fc317dfe84624"
+      },
+      {
+        "path": "shards/engine_traces/wave_0004.jsonl.zst",
+        "rows": 12877,
+        "uncompressed_bytes": 86823339,
+        "compressed_bytes": 3563152,
+        "sha256": "6fd86519fa0bcc8cb070971fb79936a4bfaf4bd554ad1cc6e28fba82bb8c3f94"
+      },
+      {
+        "path": "shards/engine_traces/wave_0005.jsonl.zst",
+        "rows": 12939,
+        "uncompressed_bytes": 82462020,
+        "compressed_bytes": 3087683,
+        "sha256": "fd050db1d906a6504e0bdc518d15006b0e3ffdeb69f9b5faeed33d8104c98ddc"
+      },
+      {
+        "path": "shards/engine_traces/wave_0006.jsonl.zst",
+        "rows": 6741,
+        "uncompressed_bytes": 50636634,
+        "compressed_bytes": 2703889,
+        "sha256": "b3dc4ab0cd88c27edf321bd96e8de77b457439de02e9d938251aa9b5c4c148f1"
+      }
+    ]
+  }
+}
