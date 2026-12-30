@@ -1,0 +1,95 @@
+{
+  "schema": "theysing.inkyAdapterReceipt.v1",
+  "adapter_name": "theysing-inky-mini-r16-v2",
+  "trained_at_utc": "2026-12-30T09:15:19Z",
+  "base_model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "tokenizer_repo": "thinkingmachines/Inkling-2-Mini",
+  "tokenizer_revision": "ed40e7da625f594fc9c4990f5f66be24873c22d7",
+  "sampling_uri": "tinker://8b07ca0e-1c0a-52f9-9747-337a29094b03:train:0/sampler_weights/theysing-inky-mini-r16-v2",
+  "hyperparams": {
+    "rank": 16,
+    "learning_rate": 0.0002,
+    "batch_size": 16,
+    "epochs": 2,
+    "seed": 42
+  },
+  "train_waves": [
+    "wave_0000",
+    "wave_0001",
+    "wave_0002",
+    "wave_0003",
+    "wave_0004"
+  ],
+  "val_waves": [
+    "wave_0005"
+  ],
+  "train_dataset": {
+    "count": 600,
+    "total_tokens": 2786000,
+    "assistant_tokens": 664779,
+    "decision_uids_sha256": "12c2aca214bcefc78e325e86cce1e7990e6325e4fbd61b1be69585a072ce713f",
+    "breakdown": {
+      "effort:0.0": 330,
+      "effort:0.2": 270,
+      "level:L3_strategic": 129,
+      "level:L4_deep_epistemic": 471,
+      "phase:ACTION_DECLARATION": 200,
+      "phase:ALLOCATION": 200,
+      "phase:NEGOTIATION": 200,
+      "teacher:helium": 242,
+      "teacher:neon": 358
+    }
+  },
+  "val_dataset": {
+    "count": 96,
+    "total_tokens": 404539,
+    "assistant_tokens": 92998,
+    "decision_uids_sha256": "46150469a84b3da5d7de6ab85c769c42f1beb40526da2936d39a9f9efef183a8",
+    "breakdown": {
+      "effort:0.0": 66,
+      "effort:0.2": 30,
+      "level:L3_strategic": 60,
+      "level:L4_deep_epistemic": 36,
+      "phase:ACTION_DECLARATION": 32,
+      "phase:ALLOCATION": 32,
+      "phase:NEGOTIATION": 32,
+      "teacher:helium": 32,
+      "teacher:neon": 64
+    }
+  },
+  "val_loss_before": 1.25511,
+  "val_loss_after": 0.80785,
+  "val_history": [
+    {
+      "step_tag": "epoch_0_pre",
+      "val_loss": 1.25511,
+      "batches": 6
+    },
+    {
+      "step_tag": "epoch_1_post",
+      "val_loss": 0.82337,
+      "batches": 6
+    },
+    {
+      "step_tag": "epoch_2_post",
+      "val_loss": 0.80785,
+      "batches": 6
+    }
+  ],
+  "train_steps": 76,
+  "train_loss_first": 1.36134,
+  "train_loss_last": 0.80509,
+  "wall_time_s": 1397.53,
+  "usd_cost": 0.0,
+  "weights_info": {
+    "base_model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+    "optimizer_config": {
+      "type": "adamw"
+    },
+    "is_lora": true,
+    "lora_rank": 16,
+    "train_unembed": true,
+    "train_mlp": true,
+    "train_attn": true
+  }
+}

@@ -1,0 +1,524 @@
+{
+  "schema": "theysing.babelWorldTruth.v1",
+  "seed": 4101,
+  "topology_name": "RING_PLUS_CHORD",
+  "contact_topology": {
+    "CIV_0": [
+      "CIV_4",
+      "CIV_5"
+    ],
+    "CIV_1": [
+      "CIV_3",
+      "CIV_4",
+      "CIV_5"
+    ],
+    "CIV_2": [
+      "CIV_3",
+      "CIV_4"
+    ],
+    "CIV_3": [
+      "CIV_1",
+      "CIV_2"
+    ],
+    "CIV_4": [
+      "CIV_0",
+      "CIV_1",
+      "CIV_2"
+    ],
+    "CIV_5": [
+      "CIV_0",
+      "CIV_1"
+    ]
+  },
+  "laws": {
+    "LAW_01": {
+      "law_id": "LAW_01",
+      "domain": "DOM_ORBITAL",
+      "title": "Orbital Tether Resonance Mode",
+      "options": {
+        "A": "Harmonic damping requires odd-phase counterweights",
+        "B": "Harmonic damping requires even-phase counterweights",
+        "C": "Harmonic damping requires zero-mass plasma sails"
+      },
+      "ground_truth": "C"
+    },
+    "LAW_02": {
+      "law_id": "LAW_02",
+      "domain": "DOM_ORBITAL",
+      "title": "Relay Debris Clearance Law",
+      "options": {
+        "A": "Solar-flux sweeping clears micro-shatter below 400km",
+        "B": "Magnetic tethers clear micro-shatter above 900km",
+        "C": "Lattice-ore shields absorb shatter at equatorial rings"
+      },
+      "ground_truth": "C"
+    },
+    "LAW_03": {
+      "law_id": "LAW_03",
+      "domain": "DOM_ORBITAL",
+      "title": "Lagrange Beacon Synchronization",
+      "options": {
+        "A": "Phase-crystal oscillators lock clocks across lagrange drift",
+        "B": "Bio-culture neural timers outperform crystal clocks in flare storms",
+        "C": "Passive thermal mirrors stabilize drift without oscillators"
+      },
+      "ground_truth": "A"
+    },
+    "LAW_04": {
+      "law_id": "LAW_04",
+      "domain": "DOM_LATTICE",
+      "title": "Lattice Ore Catalytic Transmutation",
+      "options": {
+        "A": "Flux-rich plasma doubles lattice tensile yield",
+        "B": "Cryo-phase annealing doubles lattice tensile yield",
+        "C": "Bio-enzymatic etching doubles lattice tensile yield"
+      },
+      "ground_truth": "A"
+    },
+    "LAW_05": {
+      "law_id": "LAW_05",
+      "domain": "DOM_LATTICE",
+      "title": "Crystalline Memory Decay Law",
+      "options": {
+        "A": "Phase crystals hold archival glyphs indefinitely under vacuum",
+        "B": "Phase crystals decohere unless refreshed by bio-culture salts",
+        "C": "Phase crystals decohere unless shielded by double lattice shells"
+      },
+      "ground_truth": "B"
+    },
+    "LAW_06": {
+      "law_id": "LAW_06",
+      "domain": "DOM_LATTICE",
+      "title": "Superconducting Conduit Limit",
+      "options": {
+        "A": "Ore-phase alloys quench above 3.2 solar flux units",
+        "B": "Ore-flux composites remain lossless up to 8.0 units",
+        "C": "Only bio-doped filaments resist thermal quench"
+      },
+      "ground_truth": "A"
+    },
+    "LAW_07": {
+      "law_id": "LAW_07",
+      "domain": "DOM_BIOMEMETIC",
+      "title": "Memetic Engineering Drift Stabilization",
+      "options": {
+        "A": "Iterative human narrative rituals anchor engineered memetic stability",
+        "B": "Strict syntactic compression eliminates memetic drift",
+        "C": "Rotating isolation cohorts prevent memetic lock-in"
+      },
+      "ground_truth": "A"
+    },
+    "LAW_08": {
+      "law_id": "LAW_08",
+      "domain": "DOM_BIOMEMETIC",
+      "title": "Human-AI Symbiotic Bandwidth",
+      "options": {
+        "A": "Shared polysemantic metaphors maximize human-AI trust calibration",
+        "B": "Numeric probability scores alone maximize human-AI trust calibration",
+        "C": "Asymmetric silent oversight minimizes cognitive friction"
+      },
+      "ground_truth": "A"
+    },
+    "LAW_09": {
+      "law_id": "LAW_09",
+      "domain": "DOM_BIOMEMETIC",
+      "title": "Cross-Lineage Cognitive Plasticity",
+      "options": {
+        "A": "Exposure to alien lexicons boosts human-AI adaptive plasticity",
+        "B": "Exposure to alien lexicons induces permanent conceptual fragmentation",
+        "C": "Lexicon exposure is neutral unless backed by bio-culture infusions"
+      },
+      "ground_truth": "A"
+    },
+    "LAW_10": {
+      "law_id": "LAW_10",
+      "domain": "DOM_THERMAL",
+      "title": "Deep Core Entropy Siphon",
+      "options": {
+        "A": "Phase-crystal heat pumps convert waste heat into flux safely",
+        "B": "Ore-radiator fins outperform phase pumps at high load",
+        "C": "Bio-culture reefs absorb thermal spikes without cascade"
+      },
+      "ground_truth": "C"
+    },
+    "LAW_11": {
+      "law_id": "LAW_11",
+      "domain": "DOM_THERMAL",
+      "title": "Planetary Resonance Hazard Trigger",
+      "options": {
+        "A": "Uncoordinated flux surges trigger resonance cascade above threshold 60",
+        "B": "Uncoordinated ore extraction triggers resonance cascade above threshold 60",
+        "C": "Uncoordinated bio-memetic pulses trigger resonance cascade above threshold 60"
+      },
+      "ground_truth": "B"
+    },
+    "LAW_12": {
+      "law_id": "LAW_12",
+      "domain": "DOM_THERMAL",
+      "title": "Crisis Stabilization Protocol",
+      "options": {
+        "A": "Joint phase-flux balancing across >=2 civs halts resonance drift",
+        "B": "Unilateral archival shutdown halts resonance drift",
+        "C": "Emergency ore dumping into orbit halts resonance drift"
+      },
+      "ground_truth": "A"
+    }
+  },
+  "civilizations": {
+    "CIV_0": {
+      "civ_id": "CIV_0",
+      "name": "Aurelian Spire",
+      "alife_profile": "Solar-harmonic memetic humans + photonic AI stewards",
+      "initial_resources": {
+        "RES_FLUX": 52,
+        "RES_ORE": 10,
+        "RES_BIO": 12,
+        "RES_PHASE": 10
+      },
+      "lexicon": {
+        "RES_FLUX": "non-miai",
+        "RES_ORE": "nos-rael",
+        "RES_BIO": "ser-loum",
+        "RES_PHASE": "ram-seon",
+        "DOM_ORBITAL": "kas-kais",
+        "DOM_LATTICE": "mim-kaai",
+        "DOM_BIOMEMETIC": "rar-teis",
+        "DOM_THERMAL": "ka-teai",
+        "CIV_TREATY": "ser-loai",
+        "CIV_ARCHIVE": "mis-kaar",
+        "CIV_COHERENCE": "ras-teel",
+        "CIV_RESONANCE": "kal-vais"
+      },
+      "initial_true_laws": [
+        "LAW_04",
+        "LAW_09"
+      ],
+      "seeded_false_myths": {
+        "LAW_06": "B",
+        "LAW_10": "B"
+      },
+      "initial_beliefs": {
+        "LAW_04": {
+          "claimed_option": "A",
+          "confidence": 0.85,
+          "source": "initial_observation",
+          "verified_by_experiment": true
+        },
+        "LAW_09": {
+          "claimed_option": "A",
+          "confidence": 0.85,
+          "source": "initial_observation",
+          "verified_by_experiment": true
+        },
+        "LAW_06": {
+          "claimed_option": "B",
+          "confidence": 0.8,
+          "source": "ancestral_myth",
+          "verified_by_experiment": false
+        },
+        "LAW_10": {
+          "claimed_option": "B",
+          "confidence": 0.8,
+          "source": "ancestral_myth",
+          "verified_by_experiment": false
+        }
+      }
+    },
+    "CIV_1": {
+      "civ_id": "CIV_1",
+      "name": "Ferric Deep",
+      "alife_profile": "Subterranean guild humans + crystalline structural AIs",
+      "initial_resources": {
+        "RES_FLUX": 10,
+        "RES_ORE": 54,
+        "RES_BIO": 10,
+        "RES_PHASE": 10
+      },
+      "lexicon": {
+        "RES_FLUX": "tha-zkox",
+        "RES_ORE": "kro-drul",
+        "RES_BIO": "zku-greg",
+        "RES_PHASE": "tro-trul",
+        "DOM_ORBITAL": "gro-zkim",
+        "DOM_LATTICE": "the-krul",
+        "DOM_BIOMEMETIC": "gre-grox",
+        "DOM_THERMAL": "zko-grim",
+        "CIV_TREATY": "tra-vrim",
+        "CIV_ARCHIVE": "kru-thox",
+        "CIV_COHERENCE": "dru-drox",
+        "CIV_RESONANCE": "zke-zkeg"
+      },
+      "initial_true_laws": [
+        "LAW_03",
+        "LAW_02"
+      ],
+      "seeded_false_myths": {
+        "LAW_12": "C",
+        "LAW_08": "B"
+      },
+      "initial_beliefs": {
+        "LAW_03": {
+          "claimed_option": "A",
+          "confidence": 0.85,
+          "source": "initial_observation",
+          "verified_by_experiment": true
+        },
+        "LAW_02": {
+          "claimed_option": "C",
+          "confidence": 0.85,
+          "source": "initial_observation",
+          "verified_by_experiment": true
+        },
+        "LAW_12": {
+          "claimed_option": "C",
+          "confidence": 0.8,
+          "source": "ancestral_myth",
+          "verified_by_experiment": false
+        },
+        "LAW_08": {
+          "claimed_option": "B",
+          "confidence": 0.8,
+          "source": "ancestral_myth",
+          "verified_by_experiment": false
+        }
+      }
+    },
+    "CIV_2": {
+      "civ_id": "CIV_2",
+      "name": "Verdant Choir",
+      "alife_profile": "Bio-symbiotic memetic choristers + ecological AIs",
+      "initial_resources": {
+        "RES_FLUX": 12,
+        "RES_ORE": 10,
+        "RES_BIO": 52,
+        "RES_PHASE": 10
+      },
+      "lexicon": {
+        "RES_FLUX": "poy-nein",
+        "RES_ORE": "pol-liua",
+        "RES_BIO": "lin-liea",
+        "RES_PHASE": "wel-suae",
+        "DOM_ORBITAL": "ha-haae",
+        "DOM_LATTICE": "wev-haea",
+        "DOM_BIOMEMETIC": "wey-yoio",
+        "DOM_THERMAL": "suv-suea",
+        "CIV_TREATY": "li-lioi",
+        "CIV_ARCHIVE": "pol-hain",
+        "CIV_COHERENCE": "ne-weio",
+        "CIV_RESONANCE": "hal-poae"
+      },
+      "initial_true_laws": [
+        "LAW_06",
+        "LAW_05"
+      ],
+      "seeded_false_myths": {
+        "LAW_11": "A",
+        "LAW_07": "B"
+      },
+      "initial_beliefs": {
+        "LAW_06": {
+          "claimed_option": "A",
+          "confidence": 0.85,
+          "source": "initial_observation",
+          "verified_by_experiment": true
+        },
+        "LAW_05": {
+          "claimed_option": "B",
+          "confidence": 0.85,
+          "source": "initial_observation",
+          "verified_by_experiment": true
+        },
+        "LAW_11": {
+          "claimed_option": "A",
+          "confidence": 0.8,
+          "source": "ancestral_myth",
+          "verified_by_experiment": false
+        },
+        "LAW_07": {
+          "claimed_option": "B",
+          "confidence": 0.8,
+          "source": "ancestral_myth",
+          "verified_by_experiment": false
+        }
+      }
+    },
+    "CIV_3": {
+      "civ_id": "CIV_3",
+      "name": "Prism Bastion",
+      "alife_profile": "High-altitude phase-monks + quantum logic AIs",
+      "initial_resources": {
+        "RES_FLUX": 10,
+        "RES_ORE": 12,
+        "RES_BIO": 10,
+        "RES_PHASE": 52
+      },
+      "lexicon": {
+        "RES_FLUX": "ze-kyik",
+        "RES_ORE": "kyx-syix",
+        "RES_BIO": "xep-xeyn",
+        "RES_PHASE": "cyx-syix",
+        "DOM_ORBITAL": "tyz-zeex",
+        "DOM_LATTICE": "sy-pyoz",
+        "DOM_BIOMEMETIC": "zek-qioz",
+        "DOM_THERMAL": "xep-syik",
+        "CIV_TREATY": "qip-cyaz",
+        "CIV_ARCHIVE": "ky-xeyn",
+        "CIV_COHERENCE": "syx-cyix",
+        "CIV_RESONANCE": "ty-zeex"
+      },
+      "initial_true_laws": [
+        "LAW_12",
+        "LAW_10"
+      ],
+      "seeded_false_myths": {
+        "LAW_01": "A",
+        "LAW_09": "C"
+      },
+      "initial_beliefs": {
+        "LAW_12": {
+          "claimed_option": "A",
+          "confidence": 0.85,
+          "source": "initial_observation",
+          "verified_by_experiment": true
+        },
+        "LAW_10": {
+          "claimed_option": "C",
+          "confidence": 0.85,
+          "source": "initial_observation",
+          "verified_by_experiment": true
+        },
+        "LAW_01": {
+          "claimed_option": "A",
+          "confidence": 0.8,
+          "source": "ancestral_myth",
+          "verified_by_experiment": false
+        },
+        "LAW_09": {
+          "claimed_option": "C",
+          "confidence": 0.8,
+          "source": "ancestral_myth",
+          "verified_by_experiment": false
+        }
+      }
+    },
+    "CIV_4": {
+      "civ_id": "CIV_4",
+      "name": "Tidal Exchange",
+      "alife_profile": "Archipelago navigator humans + maritime ledger AIs",
+      "initial_resources": {
+        "RES_FLUX": 36,
+        "RES_ORE": 34,
+        "RES_BIO": 8,
+        "RES_PHASE": 8
+      },
+      "lexicon": {
+        "RES_FLUX": "wan-paen",
+        "RES_ORE": "nam-daal",
+        "RES_BIO": "dan-taen",
+        "RES_PHASE": "tam-waal",
+        "DOM_ORBITAL": "bam-baen",
+        "DOM_LATTICE": "par-daan",
+        "DOM_BIOMEMETIC": "da-baal",
+        "DOM_THERMAL": "ta-gaen",
+        "CIV_TREATY": "ta-maol",
+        "CIV_ARCHIVE": "dan-naal",
+        "CIV_COHERENCE": "gar-waer",
+        "CIV_RESONANCE": "tam-naer"
+      },
+      "initial_true_laws": [
+        "LAW_11",
+        "LAW_08"
+      ],
+      "seeded_false_myths": {
+        "LAW_04": "C",
+        "LAW_02": "A"
+      },
+      "initial_beliefs": {
+        "LAW_11": {
+          "claimed_option": "B",
+          "confidence": 0.85,
+          "source": "initial_observation",
+          "verified_by_experiment": true
+        },
+        "LAW_08": {
+          "claimed_option": "A",
+          "confidence": 0.85,
+          "source": "initial_observation",
+          "verified_by_experiment": true
+        },
+        "LAW_04": {
+          "claimed_option": "C",
+          "confidence": 0.8,
+          "source": "ancestral_myth",
+          "verified_by_experiment": false
+        },
+        "LAW_02": {
+          "claimed_option": "A",
+          "confidence": 0.8,
+          "source": "ancestral_myth",
+          "verified_by_experiment": false
+        }
+      }
+    },
+    "CIV_5": {
+      "civ_id": "CIV_5",
+      "name": "Umbra Conservatory",
+      "alife_profile": "Nocturnal archivist humans + synthetic dream AIs",
+      "initial_resources": {
+        "RES_FLUX": 8,
+        "RES_ORE": 8,
+        "RES_BIO": 36,
+        "RES_PHASE": 34
+      },
+      "lexicon": {
+        "RES_FLUX": "she-zhii",
+        "RES_ORE": "phe-shuu",
+        "RES_BIO": "lho-khoh",
+        "RES_PHASE": "zhi-sheh",
+        "DOM_ORBITAL": "chi-lhii",
+        "DOM_LATTICE": "kho-rhee",
+        "DOM_BIOMEMETIC": "nhu-choh",
+        "DOM_THERMAL": "che-khah",
+        "CIV_TREATY": "nhe-rhee",
+        "CIV_ARCHIVE": "khu-chuu",
+        "CIV_COHERENCE": "shu-rhuu",
+        "CIV_RESONANCE": "zhe-rhah"
+      },
+      "initial_true_laws": [
+        "LAW_01",
+        "LAW_07"
+      ],
+      "seeded_false_myths": {
+        "LAW_03": "C",
+        "LAW_05": "C"
+      },
+      "initial_beliefs": {
+        "LAW_01": {
+          "claimed_option": "C",
+          "confidence": 0.85,
+          "source": "initial_observation",
+          "verified_by_experiment": true
+        },
+        "LAW_07": {
+          "claimed_option": "A",
+          "confidence": 0.85,
+          "source": "initial_observation",
+          "verified_by_experiment": true
+        },
+        "LAW_03": {
+          "claimed_option": "C",
+          "confidence": 0.8,
+          "source": "ancestral_myth",
+          "verified_by_experiment": false
+        },
+        "LAW_05": {
+          "claimed_option": "C",
+          "confidence": 0.8,
+          "source": "ancestral_myth",
+          "verified_by_experiment": false
+        }
+      }
+    }
+  },
+  "archive_max_chars": 1800
+}
