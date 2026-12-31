@@ -49,9 +49,12 @@ ASI strata (6,7) are reachable in longer scenarios; archived 52-game corpus maxT
 ASI6/7 mechanics -> underexplored eval cells.
 
 ## P6 Decisions inside a game are not independent
-Claim: per-decision pseudoreplication inflates n: all 7 factions share pre_state_hash per phase
-(adjudication.pre_state_hash identical across factions same phase in archived shards), trust matrix and
-counters couple seats, Act-persistent conversation couples turns within act_turns=4..6 windows.
+Claim: per-decision pseudoreplication inflates n: inside one game all seven factions receive identical
+Global Counters / Faction Standings / Active Pacts / Recent Messages blocks in the same (turn, phase)
+prompt (verified: per-game counter strings unique across factions, enumerated archived shards), trust
+matrix rows couple seats, and Act-persistent conversation couples turns within act_turns=4..6 windows.
+Note adjudication.pre_state_hash differs per faction (state serialized per faction view) and is NOT
+equality evidence; coupling evidence is the shared prompt blocks above.
 Consequence: bootstrap by game (resample matches) for any model contrast; report median + 95% CI over
 game resamples, never decision-level CIs. frontier-01 used 2000 game resamples.
 
