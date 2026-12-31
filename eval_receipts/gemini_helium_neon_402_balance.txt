@@ -1,0 +1,3 @@
+2026-12-30 UTC probes POST chat/completions models google/gemini-helium and google/gemini-4-neon
+HTTP 402 body: {"error":{"message":"Insufficient balance (including overdraft). Please add funds to continue. Requests are authenticated by PRIME_API_KEY and billed to the personal balance unless the request include..."}}
+Also prime-agent rlm.spawn children model prime-inference/google/gemini-helium and google/gemini-4-neon failed: Error: 402 Insufficient balance...

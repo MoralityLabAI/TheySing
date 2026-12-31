@@ -1,0 +1,2 @@
+2026-12-30 UTC probe POST https://api.pinference.ai/api/v1/chat/completions model PrimeIntellect/INTELLECT-4-free
+HTTP 429 body: {"error":{"message":"Too many concurrent requests for this model (limit: 4). Try again shortly.","type":"rate_limit_exceeded","param":null,"code":"rate_limited"},"request_id":"c5359db663b1290d9b2b234bb08aede1","inference_id":"c5359db663b1290d9b2b234bb08aede1"}
